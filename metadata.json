@@ -1,0 +1,9 @@
+{
+  "name": "CampusAR",
+  "description": "An augmented reality campus navigation and information portal powered by Gemini. Point your camera at buildings to learn about them, or ask questions about the campus.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

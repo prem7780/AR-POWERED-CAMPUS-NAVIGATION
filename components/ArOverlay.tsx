@@ -107,7 +107,7 @@ export const ArOverlay: React.FC<ArOverlayProps> = ({ onScan, isScanning, nearby
       const LABEL_HEIGHT = 14; // Estimated height in %
 
       return visiblePoints.map(point => {
-          if (!point.isVisible) return point;
+          if (!point.isVisible) return { ...point, labelY: point.yPos };
 
           let adjustedY = point.yPos;
           
